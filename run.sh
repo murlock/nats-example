@@ -1,1 +1,1 @@
-docker run -p 4222:4222 -ti nats:latest -js
+docker run --rm -p 4222:4222 -ti nats:latest -js
